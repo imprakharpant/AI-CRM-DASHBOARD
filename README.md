@@ -1,6 +1,6 @@
-# Xeno AI CRM — Production-Ready AI-Native Mini CRM
+# AI CRM — Production-Ready AI-Native Mini CRM
 
-Xeno AI CRM is a customer engagement platform designed for marketers to upload customer data, segment audiences using natural language, draft campaigns using generative AI, simulate message delivery, track campaign conversion funnels, and analyze results using AI-generated summaries.
+ AI CRM is a customer engagement platform designed for marketers to upload customer data, segment audiences using natural language, draft campaigns using generative AI, simulate message delivery, track campaign conversion funnels, and analyze results using AI-generated summaries.
 
 ---
 
